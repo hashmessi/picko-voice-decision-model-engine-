@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" role="img" aria-label="Picko AI Voice and Deterministic Arbitrage Pipeline">
+  <defs>
+    <marker id="aiArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#047826"/>
+    </marker>
+    <filter id="aiShadow" x="-4%" y="-6%" width="108%" height="114%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#0F2417" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="446" rx="22" fill="#FFFFFF" stroke="#6FD390" stroke-width="2"/>
+
+  <text x="34" y="40" font-family="Lexend, Segoe UI, system-ui, sans-serif" font-size="21" font-weight="800" fill="#0F2417">
+    AI Voice Intake, No-Guess Parser &amp; Hybrid Arbitrage Pipeline
+  </text>
+  <text x="34" y="62" font-family="Manrope, Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#4B6755">
+    Zero-hallucination boundary: LLMs only extract JSON constraints; routes &amp; fares are computed deterministically.
+  </text>
+
+  <!-- Step 1 -->
+  <g filter="url(#aiShadow)" font-family="Manrope, Segoe UI, system-ui, sans-serif">
+    <rect x="28" y="88" width="262" height="328" rx="16" fill="#F4FBF6" stroke="#6FD390" stroke-width="1.8"/>
+    <rect x="44" y="104" width="84" height="24" rx="12" fill="#047826"/>
+    <text x="86" y="120" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF">STAGE 1</text>
+    <text x="44" y="150" font-family="Lexend, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="800" fill="#0F2417">Speech &amp; Dictation</text>
+
+    <rect x="44" y="166" width="230" height="72" rx="10" fill="#FFFFFF" stroke="#D4EBDC" stroke-width="1.2"/>
+    <text x="56" y="187" font-size="12" font-weight="800" fill="#047826">Wispr Flow Pro Channel</text>
+    <text x="56" y="205" font-size="11" font-weight="600" fill="#324F3C">Dictation textarea + auto-submit</text>
+    <text x="56" y="221" font-size="11" font-weight="600" fill="#4B6755">950-row CSV dict + 6 snippets</text>
+
+    <rect x="44" y="248" width="230" height="92" rx="10" fill="#FFFFFF" stroke="#D4EBDC" stroke-width="1.2"/>
+    <text x="56" y="269" font-size="12" font-weight="800" fill="#047826">Audio STT Chain (/api/speech)</text>
+    <text x="56" y="287" font-size="11" font-weight="600" fill="#324F3C">1. Wispr Flow API (5.0s, optional)</text>
+    <text x="56" y="303" font-size="11" font-weight="600" fill="#324F3C">2. Groq Whisper v3 Turbo (6.0s)</text>
+    <text x="56" y="319" font-size="11" font-weight="600" fill="#324F3C">3. Gemini 3 Flash Audio (6.5s)</text>
+    <text x="56" y="334" font-size="10.5" font-weight="600" fill="#4B6755">4. Browser Web Speech fallback</text>
+
+    <rect x="44" y="350" width="230" height="48" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="56" y="370" font-size="11.5" font-weight="800" fill="#92400E">Hallucination &amp; Silence Guard</text>
+    <text x="56" y="386" font-size="10.5" font-weight="600" fill="#92400E">Filters no_speech_prob &amp; Whisper loops</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g filter="url(#aiShadow)" font-family="Manrope, Segoe UI, system-ui, sans-serif">
+    <rect x="322" y="88" width="268" height="328" rx="16" fill="#F4FBF6" stroke="#6FD390" stroke-width="1.8"/>
+    <rect x="338" y="104" width="84" height="24" rx="12" fill="#047826"/>
+    <text x="380" y="120" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF">STAGE 2</text>
+    <text x="338" y="150" font-family="Lexend, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="800" fill="#0F2417">Security &amp; Parse</text>
+
+    <rect x="338" y="166" width="236" height="68" rx="10" fill="#FFFFFF" stroke="#D4EBDC" stroke-width="1.2"/>
+    <text x="350" y="187" font-size="12" font-weight="800" fill="#0F2417">Trust Boundary Guard</text>
+    <text x="350" y="205" font-size="11" font-weight="600" fill="#324F3C">Redacts phones, UPI IDs, emails</text>
+    <text x="350" y="221" font-size="11" font-weight="600" fill="#4B6755">Strips injection + """TRANSCRIPT"""</text>
+
+    <rect x="338" y="244" width="236" height="86" rx="10" fill="#E2F6E9" stroke="#07B53B" stroke-width="1.2"/>
+    <text x="350" y="265" font-size="12" font-weight="800" fill="#047826">3-Tier Intent Extraction</text>
+    <text x="350" y="283" font-size="11" font-weight="600" fill="#0F2417">1. Groq qwen/qwen3.8-27b (2.2s)</text>
+    <text x="350" y="299" font-size="11" font-weight="600" fill="#0F2417">2. Gemini 3 Flash JSON (2.6s)</text>
+    <text x="350" y="315" font-size="11" font-weight="600" fill="#0F2417">3. Deterministic Regex + Indic cues</text>
+
+    <rect x="338" y="340" width="236" height="58" rx="10" fill="#FFFFFF" stroke="#D4EBDC" stroke-width="1.2"/>
+    <text x="350" y="360" font-size="11.5" font-weight="800" fill="#0F2417">Self-Correction &amp; Single-Stop</text>
+    <text x="350" y="377" font-size="10.5" font-weight="600" fill="#324F3C">"Rs 60 illa 80" -&gt; 80 · "T. Nagar" -&gt; dest</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g filter="url(#aiShadow)" font-family="Manrope, Segoe UI, system-ui, sans-serif">
+    <rect x="622" y="88" width="268" height="328" rx="16" fill="#F4FBF6" stroke="#6FD390" stroke-width="1.8"/>
+    <rect x="638" y="104" width="84" height="24" rx="12" fill="#047826"/>
+    <text x="680" y="120" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF">STAGE 3</text>
+    <text x="638" y="150" font-family="Lexend, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="800" fill="#0F2417">Ground &amp; Arbitrage</text>
+
+    <rect x="638" y="166" width="236" height="68" rx="10" fill="#FFFFFF" stroke="#D4EBDC" stroke-width="1.2"/>
+    <text x="650" y="187" font-size="12" font-weight="800" fill="#0F2417">Phonetic Hub Resolver</text>
+    <text x="650" y="205" font-size="11" font-weight="600" fill="#324F3C">Strips -la/-ku/-inda · ASR rewrites</text>
+    <text x="650" y="221" font-size="11" font-weight="600" fill="#4B6755">Outputs: exact | ambiguous | none</text>
+
+    <rect x="638" y="244" width="236" height="86" rx="10" fill="#E2F6E9" stroke="#07B53B" stroke-width="1.2"/>
+    <text x="650" y="265" font-size="12" font-weight="800" fill="#047826">3-Candidate Route Synthesis</text>
+    <text x="650" y="283" font-size="11" font-weight="600" fill="#0F2417">• Hybrid (Metro/Rail + Rapido/Auto)</text>
+    <text x="650" y="299" font-size="11" font-weight="600" fill="#0F2417">• Direct Transit (Metro / Rail / Bus)</text>
+    <text x="650" y="315" font-size="11" font-weight="600" fill="#0F2417">• Direct Ride (Rapido / Auto)</text>
+
+    <rect x="638" y="340" width="236" height="58" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="650" y="360" font-size="11.5" font-weight="800" fill="#92400E">Objective Cost Scoring</text>
+    <text x="650" y="377" font-size="10.5" font-weight="600" fill="#92400E">mins + 0.4*INR + walk + 1.5km hazards</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g filter="url(#aiShadow)" font-family="Manrope, Segoe UI, system-ui, sans-serif">
+    <rect x="922" y="88" width="250" height="328" rx="16" fill="#047826" stroke="#03541B" stroke-width="2"/>
+    <rect x="938" y="104" width="84" height="24" rx="12" fill="#FFFFFF"/>
+    <text x="980" y="120" text-anchor="middle" font-size="11" font-weight="800" fill="#047826">STAGE 4</text>
+    <text x="938" y="150" font-family="Lexend, Segoe UI, system-ui, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">Decision &amp; Voice</text>
+
+    <rect x="938" y="166" width="218" height="74" rx="10" fill="#FFFFFF"/>
+    <text x="950" y="187" font-size="12" font-weight="800" fill="#0F2417">One Authoritative Move</text>
+    <text x="950" y="205" font-size="11" font-weight="600" fill="#324F3C">Best Move + Cheapest + Fastest</text>
+    <text x="950" y="222" font-size="11" font-weight="600" fill="#047826">Savings vs Direct Auto (INR)</text>
+
+    <rect x="938" y="250" width="218" height="80" rx="10" fill="#E2F6E9"/>
+    <text x="950" y="271" font-size="12" font-weight="800" fill="#047826">Mother-Tongue Voice-Back</text>
+    <text x="950" y="289" font-size="11" font-weight="600" fill="#0F2417">1. Native Web Speech (ta/kn/hi/en)</text>
+    <text x="950" y="306" font-size="11" font-weight="600" fill="#0F2417">2. Gemini TTS WAV (/api/tts)</text>
+    <text x="950" y="322" font-size="10.5" font-weight="600" fill="#324F3C">Bilingual Tamil + Tanglish summary</text>
+
+    <rect x="938" y="340" width="218" height="58" rx="10" fill="#FFFFFF"/>
+    <text x="950" y="360" font-size="11.5" font-weight="800" fill="#0F2417">One-Tap Street Execution</text>
+    <text x="950" y="377" font-size="10.5" font-weight="600" fill="#324F3C">Driver gate card + Maps/Uber/Rapido/QR</text>
+  </g>
+
+  <!-- Stage Arrows -->
+  <g stroke="#047826" stroke-width="2.5" fill="none" marker-end="url(#aiArrow)">
+    <path d="M290,252 L320,252"/>
+    <path d="M590,252 L620,252"/>
+    <path d="M890,252 L920,252"/>
+  </g>
+</svg>

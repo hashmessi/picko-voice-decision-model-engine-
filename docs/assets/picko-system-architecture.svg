@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="Picko Full-Stack System Architecture">
+  <defs>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#047826"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <filter id="softShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F2417" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="2" y="2" width="1196" height="616" rx="22" fill="#F4FBF6" stroke="#6FD390" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="36" y="42" font-family="Lexend, Segoe UI, system-ui, sans-serif" font-size="22" font-weight="800" fill="#0F2417">
+    Picko System Architecture — Voice-First Multimodal Decision Engine
+  </text>
+  <text x="36" y="64" font-family="Manrope, Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#4B6755">
+    Next.js 15 App Router · Vercel Mumbai (bom1) Serverless · Deterministic Transit Graph + AI Fallback · Supabase 30m Moat
+  </text>
+
+  <!-- Column 1: Client / PWA -->
+  <g filter="url(#softShadow)">
+    <rect x="32" y="88" width="330" height="500" rx="18" fill="#FFFFFF" stroke="#6FD390" stroke-width="2"/>
+  </g>
+  <rect x="32" y="88" width="330" height="44" rx="18" fill="#047826"/>
+  <rect x="32" y="114" width="330" height="18" fill="#047826"/>
+  <text x="52" y="116" font-family="Lexend, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">
+    1. Client PWA &amp; 60/40 Desktop Shell
+  </text>
+
+  <g font-family="Manrope, Segoe UI, system-ui, sans-serif">
+    <rect x="50" y="148" width="294" height="68" rx="12" fill="#F4FBF6" stroke="#D4EBDC" stroke-width="1.5"/>
+    <text x="64" y="170" font-size="13" font-weight="800" fill="#0F2417">SplashAndGuideFlow + Desktop Shell</text>
+    <text x="64" y="189" font-size="11.5" font-weight="600" fill="#324F3C">60% iPhone 18 Pro Frame · 40% Kolam Showcase</text>
+    <text x="64" y="205" font-size="11" font-weight="600" fill="#4B6755">Full-bleed mobile viewport (390x844+) · Zero login</text>
+
+    <rect x="50" y="228" width="294" height="92" rx="12" fill="#E2F6E9" stroke="#07B53B" stroke-width="1.5"/>
+    <text x="64" y="250" font-size="13" font-weight="800" fill="#047826">Dual-Channel VoiceCanvasShell</text>
+    <text x="64" y="269" font-size="11.5" font-weight="600" fill="#0F2417">• Wispr Flow Pro dictation textarea + auto-submit</text>
+    <text x="64" y="286" font-size="11.5" font-weight="600" fill="#0F2417">• MediaRecorder VAD (Web Audio RMS silence stop)</text>
+    <text x="64" y="303" font-size="11.5" font-weight="600" fill="#0F2417">• Web Speech fallback + Instant Preview engine</text>
+
+    <rect x="50" y="332" width="294" height="74" rx="12" fill="#FFFFFF" stroke="#D4EBDC" stroke-width="1.5"/>
+    <text x="64" y="354" font-size="13" font-weight="800" fill="#0F2417">No-Guess ClarificationSheet</text>
+    <text x="64" y="373" font-size="11.5" font-weight="600" fill="#324F3C">1-tap phonetic hub disambiguation when noisy</text>
+    <text x="64" y="390" font-size="11" font-weight="600" fill="#4B6755">Never fabricates unknown destinations</text>
+
+    <rect x="50" y="418" width="294" height="86" rx="12" fill="#FFFFFF" stroke="#D4EBDC" stroke-width="1.5"/>
+    <text x="64" y="440" font-size="13" font-weight="800" fill="#0F2417">DecisionCard + Voice-Back + Deep Links</text>
+    <text x="64" y="459" font-size="11.5" font-weight="600" fill="#324F3C">Best Move / Cheapest / Fastest + Driver Landmark</text>
+    <text x="64" y="476" font-size="11.5" font-weight="600" fill="#324F3C">Native Web Speech (ta/kn/hi/en) -&gt; Gemini WAV</text>
+    <text x="64" y="493" font-size="11" font-weight="600" fill="#4B6755">Maps · Uber · Rapido · CMRL/Namma Metro QR</text>
+
+    <rect x="50" y="516" width="294" height="56" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="64" y="538" font-size="12.5" font-weight="800" fill="#92400E">PWA Offline Shell + WisprSetupSheet</text>
+    <text x="64" y="556" font-size="11" font-weight="600" fill="#92400E">public/sw.js + CSV Dictionary &amp; JSON Snippets</text>
+  </g>
+
+  <!-- Column 2: Next.js Route Handlers -->
+  <g filter="url(#softShadow)">
+    <rect x="422" y="88" width="356" height="500" rx="18" fill="#FFFFFF" stroke="#6FD390" stroke-width="2"/>
+  </g>
+  <rect x="422" y="88" width="356" height="44" rx="18" fill="#0F2417"/>
+  <rect x="422" y="114" width="356" height="18" fill="#0F2417"/>
+  <text x="442" y="116" font-family="Lexend, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">
+    2. Next.js 15 Node.js API Layer (bom1)
+  </text>
+
+  <g font-family="Manrope, Segoe UI, system-ui, sans-serif">
+    <rect x="440" y="148" width="320" height="58" rx="11" fill="#F4FBF6" stroke="#D4EBDC" stroke-width="1.5"/>
+    <text x="454" y="170" font-size="12.5" font-weight="800" fill="#047826">POST /api/speech (max 4MB, 25s)</text>
+    <text x="454" y="189" font-size="11" font-weight="600" fill="#324F3C">Wispr API -&gt; Groq Whisper -&gt; Gemini Audio + VAD check</text>
+
+    <rect x="440" y="216" width="320" height="68" rx="11" fill="#F4FBF6" stroke="#D4EBDC" stroke-width="1.5"/>
+    <text x="454" y="238" font-size="12.5" font-weight="800" fill="#047826">POST /api/parse (Zod + PII Fence, 25s)</text>
+    <text x="454" y="257" font-size="11" font-weight="600" fill="#324F3C">stripPiiForLogging() + """TRANSCRIPT""" isolation</text>
+    <text x="454" y="273" font-size="11" font-weight="600" fill="#324F3C">Groq Qwen -&gt; Gemini Flash -&gt; Phonetic/Regex Resolver</text>
+
+    <rect x="440" y="294" width="320" height="72" rx="11" fill="#E2F6E9" stroke="#07B53B" stroke-width="1.5"/>
+    <text x="454" y="316" font-size="12.5" font-weight="800" fill="#047826">POST /api/route (Hybrid Arbitrage, 15s)</text>
+    <text x="454" y="335" font-size="11" font-weight="600" fill="#0F2417">Deterministic 64-hub graph + Fare Slabs/Curves</text>
+    <text x="454" y="352" font-size="11" font-weight="600" fill="#0F2417">Merges 1.5km active hazards + optional Google Routes</text>
+
+    <rect x="440" y="376" width="320" height="62" rx="11" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="454" y="398" font-size="12.5" font-weight="800" fill="#92400E">GET|POST|DELETE /api/report (15s)</text>
+    <text x="454" y="417" font-size="11" font-weight="600" fill="#92400E">30-min expiring hazard alerts · Supabase + memory fallback</text>
+
+    <rect x="440" y="448" width="320" height="58" rx="11" fill="#F4FBF6" stroke="#D4EBDC" stroke-width="1.5"/>
+    <text x="454" y="470" font-size="12.5" font-weight="800" fill="#047826">POST /api/tts (25s, 40-entry LRU WAV)</text>
+    <text x="454" y="489" font-size="11" font-weight="600" fill="#324F3C">Gemini 2.5 Flash Preview TTS -> PCM16 to WAV encoder</text>
+
+    <rect x="440" y="516" width="320" height="56" rx="11" fill="#FFFFFF" stroke="#D4EBDC" stroke-width="1.5"/>
+    <text x="454" y="538" font-size="12.5" font-weight="800" fill="#0F2417">GET /api/wispr-pack &amp; GET /api/health</text>
+    <text x="454" y="556" font-size="11" font-weight="600" fill="#4B6755">CSV/JSON Wispr Pack exports · Secret-free health probe</text>
+  </g>
+
+  <!-- Column 3: Data, AI & External Services -->
+  <g filter="url(#softShadow)">
+    <rect x="838" y="88" width="330" height="500" rx="18" fill="#FFFFFF" stroke="#6FD390" stroke-width="2"/>
+  </g>
+  <rect x="838" y="88" width="330" height="44" rx="18" fill="#047826"/>
+  <rect x="838" y="114" width="330" height="18" fill="#047826"/>
+  <text x="858" y="116" font-family="Lexend, Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">
+    3. AI, Storage &amp; Transit Ground Truth
+  </text>
+
+  <g font-family="Manrope, Segoe UI, system-ui, sans-serif">
+    <rect x="856" y="148" width="294" height="86" rx="12" fill="#F4FBF6" stroke="#D4EBDC" stroke-width="1.5"/>
+    <text x="870" y="170" font-size="13" font-weight="800" fill="#0F2417">Groq Inference Cloud</text>
+    <text x="870" y="190" font-size="11.5" font-weight="600" fill="#324F3C">• whisper-large-v3-turbo (6s timeout, city prompt)</text>
+    <text x="870" y="207" font-size="11.5" font-weight="600" fill="#324F3C">• qwen/qwen3.8-27b (temp=0, JSON mode, 2.2s)</text>
+    <text x="870" y="223" font-size="11" font-weight="600" fill="#4B6755">Optional Wispr Flow API first if WISPR_FLOW_API_KEY set</text>
+
+    <rect x="856" y="246" width="294" height="86" rx="12" fill="#F4FBF6" stroke="#D4EBDC" stroke-width="1.5"/>
+    <text x="870" y="268" font-size="13" font-weight="800" fill="#0F2417">Google Gemini API</text>
+    <text x="870" y="288" font-size="11.5" font-weight="600" fill="#324F3C">• gemini-3-flash-preview (Audio STT + JSON Parser)</text>
+    <text x="870" y="305" font-size="11.5" font-weight="600" fill="#324F3C">• gemini-2.5-flash-preview-tts (Kore / Aoede WAV)</text>
+    <text x="870" y="321" font-size="11" font-weight="600" fill="#4B6755">minimal thinkingLevel for low latency</text>
+
+    <rect x="856" y="344" width="294" height="72" rx="12" fill="#E2F6E9" stroke="#07B53B" stroke-width="1.5"/>
+    <text x="870" y="366" font-size="13" font-weight="800" fill="#047826">Local City Transit Graph (Zero-Guess)</text>
+    <text x="870" y="385" font-size="11.5" font-weight="600" fill="#0F2417">src/data/city_fares.json (Zod-validated)</text>
+    <text x="870" y="402" font-size="11" font-weight="600" fill="#324F3C">32 MAA + 32 BLR hubs, exit gates, fare slabs &amp; curves</text>
+
+    <rect x="856" y="428" width="294" height="76" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="870" y="450" font-size="13" font-weight="800" fill="#92400E">Supabase PostgreSQL + Realtime</text>
+    <text x="870" y="469" font-size="11.5" font-weight="600" fill="#92400E">public.street_reports (RLS + 2800ms timeout)</text>
+    <text x="870" y="486" font-size="11" font-weight="600" fill="#92400E">Automatic 30m in-memory TTL fallback if offline</text>
+
+    <rect x="856" y="516" width="294" height="56" rx="12" fill="#FFFFFF" stroke="#D4EBDC" stroke-width="1.5"/>
+    <text x="870" y="538" font-size="12.5" font-weight="800" fill="#0F2417">Google Routes v2 (Optional, 1800ms)</text>
+    <text x="870" y="556" font-size="11" font-weight="600" fill="#4B6755">TRANSIT/DRIVE/WALK ETAs -&gt; auto Est. fallback</text>
+  </g>
+
+  <!-- Connecting Arrows -->
+  <g stroke="#047826" stroke-width="2.2" fill="none" marker-end="url(#arrowGreen)">
+    <path d="M362,177 L438,177"/>
+    <path d="M362,272 L438,250"/>
+    <path d="M362,369 L438,330"/>
+    <path d="M362,462 L438,477"/>
+    <path d="M760,177 L854,177"/>
+    <path d="M760,250 L854,280"/>
+    <path d="M760,330 L854,380"/>
+    <path d="M760,477 L854,296"/>
+    <path d="M760,352 L854,544"/>
+  </g>
+  <g stroke="#D97706" stroke-width="2.2" fill="none" marker-end="url(#arrowAmber)">
+    <path d="M362,544 L438,407"/>
+    <path d="M760,407 L854,466"/>
+  </g>
+</svg>

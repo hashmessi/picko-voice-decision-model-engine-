@@ -1,0 +1,22 @@
+# Local environment & secrets
+.env
+.env*.local
+
+# Build & test artifacts
+.next
+out
+build
+coverage
+*.tsbuildinfo
+
+# Planning, design mocks & test suite (not needed in Vercel runtime bundle)
+.planning
+.impeccable
+docs
+tests
+DESIGN.md
+PRODUCT.md
+GEMINI.md
+complete_build_plan_voice_first_multimodal_commute_decision_engine.md
+mobile_ui_ux_design_architecture_bhasharoute.md
+vitest.config.ts

@@ -1,0 +1,1040 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-11-26",
+  "cities": {
+    "MAA": {
+      "cityCode": "MAA",
+      "cityName": "Chennai",
+      "displayLabel": "Chennai - MAA",
+      "primaryLang": "ta",
+      "defaultHubId": "maa-guindy",
+      "examplePrompts": [
+        "கிண்டி-ல இருந்து தி. நகர் போகணும், மழை, ரூ.80 மேல வேணாம்",
+        "Guindy-la irundhu T. Nagar, Rs 60... illa Rs 80 ok, 30 mins-la reach aaganum"
+      ],
+      "metroSlabs": [
+        { "maxKm": 2, "fareInr": 10 },
+        { "maxKm": 5, "fareInr": 20 },
+        { "maxKm": 12, "fareInr": 30 },
+        { "maxKm": 21, "fareInr": 40 },
+        { "maxKm": 35, "fareInr": 50 }
+      ],
+      "busSlabs": [
+        { "maxKm": 4, "fareInr": 6 },
+        { "maxKm": 8, "fareInr": 11 },
+        { "maxKm": 14, "fareInr": 15 },
+        { "maxKm": 22, "fareInr": 21 },
+        { "maxKm": 35, "fareInr": 27 }
+      ],
+      "autoCurve": {
+        "baseFareInr": 50,
+        "baseKm": 1.8,
+        "perKmInr": 18,
+        "minFareInr": 50,
+        "nightMultiplier": 1.5,
+        "rainSurgeFactor": 1.25
+      },
+      "rapidoCurve": {
+        "baseFareInr": 24,
+        "baseKm": 1.5,
+        "perKmInr": 10,
+        "minFareInr": 28,
+        "nightMultiplier": 1.2,
+        "rainSurgeFactor": 1.15
+      },
+      "hubs": [
+        {
+          "id": "maa-guindy",
+          "name": "Guindy Metro",
+          "localName": "கிண்டி மெட்ரோ",
+          "modes": ["metro", "suburban_rail", "bus"],
+          "line": "CMRL Blue Line / Suburban",
+          "lat": 13.0089,
+          "lng": 80.2127,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "GST Road & Kathipara Side", "localLabel": "கத்திப்பாரா பக்கம்", "lat": 13.0087, "lng": 80.2121 },
+            { "code": "Gate 2", "landmark": "Anna University & Industrial Estate", "localLabel": "அண்ணா பல்கலைக்கழகம் பக்கம்", "lat": 13.0094, "lng": 80.2133 }
+          ],
+          "aliases": ["Guindy", "Guindi", "Gindy", "Guindy Station", "கிண்டி"]
+        },
+        {
+          "id": "maa-saidapet",
+          "name": "Saidapet Metro",
+          "localName": "சைதாப்பேட்டை மெட்ரோ",
+          "modes": ["metro", "suburban_rail", "bus"],
+          "line": "CMRL Blue Line",
+          "lat": 13.0217,
+          "lng": 80.2232,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Anna Salai Northbound", "localLabel": "அண்ணா சாலை வடக்கு", "lat": 13.0219, "lng": 80.2235 },
+            { "code": "Gate 2", "landmark": "CIT Nagar & T. Nagar Link Road", "localLabel": "சிஐடி நகர் / தி. நகர் வழி", "lat": 13.0213, "lng": 80.2225 }
+          ],
+          "aliases": ["Saidapet", "Saidapettai", "Sydapet", "சைதாப்பேட்டை"]
+        },
+        {
+          "id": "maa-tnagar",
+          "name": "T. Nagar Bus Terminus",
+          "localName": "தி. நகர் பேருந்து நிலையம்",
+          "modes": ["bus", "suburban_rail", "auto", "rapido"],
+          "line": "MTC Hub / Mambalam",
+          "lat": 13.0418,
+          "lng": 80.2341,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate A", "landmark": "Panagal Park / Usman Road", "localLabel": "பனகல் பார்க் / உஸ்மான் சாலை", "lat": 13.0415, "lng": 80.2337 },
+            { "code": "Gate B", "landmark": "Mambalam Railway Skywalk", "localLabel": "மாம்பலம் ரயில் நிலையம்", "lat": 13.0384, "lng": 80.2279 }
+          ],
+          "aliases": ["T. Nagar", "T Nagar", "Tea Nagar", "Thyagaraya Nagar", "Panagal Park", "தி. நகர்"]
+        },
+        {
+          "id": "maa-nandanam",
+          "name": "Nandanam Metro",
+          "localName": "நந்தனம் மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Blue Line",
+          "lat": 13.0315,
+          "lng": 80.2401,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Chamiers Road & YMCA", "localLabel": "சேமியர்ஸ் சாலை", "lat": 13.0317, "lng": 80.2404 }
+          ],
+          "aliases": ["Nandanam", "Nanthanam", "Chamiers Road", "நந்தனம்"]
+        },
+        {
+          "id": "maa-teynampet",
+          "name": "Teynampet Metro",
+          "localName": "தேனாம்பேட்டை மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Blue Line",
+          "lat": 13.0445,
+          "lng": 80.2476,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Anna Arivalayam / Anna Salai", "localLabel": "அண்ணா அறிவாலயம்", "lat": 13.0448, "lng": 80.2479 }
+          ],
+          "aliases": ["Teynampet", "Thenampet", "Teynampettai", "தேனாம்பேட்டை"]
+        },
+        {
+          "id": "maa-ag-dms",
+          "name": "AG-DMS Metro",
+          "localName": "ஏஜி-டிஎம்எஸ் மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Blue Line",
+          "lat": 13.0496,
+          "lng": 80.2518,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "DMS Complex & Cathedral Road", "localLabel": "டிஎம்எஸ் வளாகம்", "lat": 13.0499, "lng": 80.2521 }
+          ],
+          "aliases": ["AG DMS", "AG-DMS", "DMS", "Cathedral Road"]
+        },
+        {
+          "id": "maa-thousand-lights",
+          "name": "Thousand Lights Metro",
+          "localName": "ஆயிரம் விளக்கு மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Blue Line",
+          "lat": 13.0581,
+          "lng": 80.2564,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Greams Road / Apollo", "localLabel": "கிரீம்ஸ் சாலை", "lat": 13.0584, "lng": 80.2568 }
+          ],
+          "aliases": ["Thousand Lights", "Aayiram Vilakku", "Greams Road", "ஆயிரம் விளக்கு"]
+        },
+        {
+          "id": "maa-lic",
+          "name": "LIC Metro",
+          "localName": "எல்ஐசி மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Blue Line",
+          "lat": 13.0649,
+          "lng": 80.2662,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Mount Road LIC Building", "localLabel": "மவுண்ட் ரோடு எல்ஐசி", "lat": 13.0652, "lng": 80.2666 }
+          ],
+          "aliases": ["LIC", "LIC Metro", "Mount Road LIC", "எல்ஐசி"]
+        },
+        {
+          "id": "maa-govt-estate",
+          "name": "Government Estate Metro",
+          "localName": "அரசினர் தோட்டம் மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Blue Line",
+          "lat": 13.0695,
+          "lng": 80.2731,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Omandurar Hospital & Triplicane", "localLabel": "ஓமந்தூரார் மருத்துவமனை", "lat": 13.0698, "lng": 80.2734 }
+          ],
+          "aliases": ["Government Estate", "Govt Estate", "Omandurar", "அரசினர் தோட்டம்"]
+        },
+        {
+          "id": "maa-central",
+          "name": "Puratchi Thalaivar Dr. M.G. Ramachandran Central",
+          "localName": "சென்னை சென்ட்ரல் மெட்ரோ",
+          "modes": ["metro", "suburban_rail", "bus"],
+          "line": "CMRL Blue / Green Interchange",
+          "lat": 13.0812,
+          "lng": 80.2753,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Chennai Central Railway Station", "localLabel": "சென்ட்ரல் ரயில் நிலையம்", "lat": 13.0823, "lng": 80.2755 },
+            { "code": "Gate 2", "landmark": "Rajiv Gandhi Govt General Hospital", "localLabel": "அரசு பொது மருத்துவமனை", "lat": 13.0802, "lng": 80.2764 }
+          ],
+          "aliases": ["Chennai Central", "Central", "MGR Central", "Park Town", "சென்ட்ரல்"]
+        },
+        {
+          "id": "maa-high-court",
+          "name": "High Court Metro",
+          "localName": "உயர் நீதிமன்றம் மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Blue Line",
+          "lat": 13.0875,
+          "lng": 80.2862,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Parrys Corner / Broadway Bus Stand", "localLabel": "பாரிமுனை / பிராட்வே", "lat": 13.0882, "lng": 80.2869 }
+          ],
+          "aliases": ["High Court", "Parrys", "Parrys Corner", "Broadway", "பாரிமுனை"]
+        },
+        {
+          "id": "maa-washermanpet",
+          "name": "Washermanpet Metro",
+          "localName": "வண்ணாரப்பேட்டை மெட்ரோ",
+          "modes": ["metro", "suburban_rail", "bus"],
+          "line": "CMRL Blue Line",
+          "lat": 13.1082,
+          "lng": 80.2816,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Thiruvottiyur High Road", "localLabel": "திருவொற்றியூர் நெடுஞ்சாலை", "lat": 13.1085, "lng": 80.282 }
+          ],
+          "aliases": ["Washermanpet", "Vannarapettai", "Washermenpet", "வண்ணாரப்பேட்டை"]
+        },
+        {
+          "id": "maa-little-mount",
+          "name": "Little Mount Metro",
+          "localName": "சின்னமலை மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Blue Line",
+          "lat": 13.0149,
+          "lng": 80.2194,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Maraimalai Adigal Bridge", "localLabel": "மறைமலை அடிகள் பாலம்", "lat": 13.0145, "lng": 80.2191 }
+          ],
+          "aliases": ["Little Mount", "Chinnamalai", "Chinna Malai", "சின்னமலை"]
+        },
+        {
+          "id": "maa-alandur",
+          "name": "Alandur Metro",
+          "localName": "ஆலந்தூர் மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Blue / Green Interchange",
+          "lat": 13.0042,
+          "lng": 80.2015,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "GST Road & Kathipara Flyover", "localLabel": "கத்திப்பாரா மேம்பாலம்", "lat": 13.0045, "lng": 80.2019 },
+            { "code": "Gate 2", "landmark": "Alandur Market / Velachery Road", "localLabel": "ஆலந்தூர் மார்க்கெட்", "lat": 13.0038, "lng": 80.2009 }
+          ],
+          "aliases": ["Alandur", "Alandoor", "Kathipara", "ஆலந்தூர்"]
+        },
+        {
+          "id": "maa-nanganallur",
+          "name": "Nanganallur Road Metro",
+          "localName": "நங்கநல்லூர் சாலை மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Blue Line",
+          "lat": 12.9999,
+          "lng": 80.1939,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Nanganallur Main Road", "localLabel": "நங்கநல்லூர் சாலை", "lat": 12.9997, "lng": 80.1937 }
+          ],
+          "aliases": ["Nanganallur", "Nanganallur Road", "OTA", "நங்கநல்லூர்"]
+        },
+        {
+          "id": "maa-meenambakkam",
+          "name": "Meenambakkam Metro",
+          "localName": "மீனம்பாக்கம் மெட்ரோ",
+          "modes": ["metro", "suburban_rail"],
+          "line": "CMRL Blue Line",
+          "lat": 12.9877,
+          "lng": 80.1765,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "GST Road / Trishulam", "localLabel": "திரிசூலம் பக்கம்", "lat": 12.9879, "lng": 80.1769 }
+          ],
+          "aliases": ["Meenambakkam", "Trishulam", "Tirusulam", "மீனம்பாக்கம்"]
+        },
+        {
+          "id": "maa-airport",
+          "name": "Chennai International Airport Metro",
+          "localName": "சென்னை விமான நிலையம் மெட்ரோ",
+          "modes": ["metro", "suburban_rail", "bus"],
+          "line": "CMRL Blue Line",
+          "lat": 12.9808,
+          "lng": 80.1636,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Domestic & International Terminal Link", "localLabel": "விமான முனையம் வழி", "lat": 12.9812, "lng": 80.1642 }
+          ],
+          "aliases": ["Chennai Airport", "Airport", "MAA Airport", "விமான நிலையம்"]
+        },
+        {
+          "id": "maa-egmore",
+          "name": "Egmore Metro",
+          "localName": "எழும்பூர் மெட்ரோ",
+          "modes": ["metro", "suburban_rail", "bus"],
+          "line": "CMRL Green Line",
+          "lat": 13.0792,
+          "lng": 80.2615,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Chennai Egmore Railway Terminal", "localLabel": "எழும்பூர் ரயில் நிலையம்", "lat": 13.0777, "lng": 80.2617 }
+          ],
+          "aliases": ["Egmore", "Ezhumboor", "Elumbur", "எழும்பூர்"]
+        },
+        {
+          "id": "maa-kilpauk",
+          "name": "Kilpauk Metro",
+          "localName": "கீழ்ப்பாக்கம் மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Green Line",
+          "lat": 13.0774,
+          "lng": 80.2428,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Kilpauk Medical College", "localLabel": "கீழ்ப்பாக்கம் மருத்துவக் கல்லூரி", "lat": 13.0778, "lng": 80.2432 }
+          ],
+          "aliases": ["Kilpauk", "KMC", "Keelpauk", "கீழ்ப்பாக்கம்"]
+        },
+        {
+          "id": "maa-shenoy-nagar",
+          "name": "Shenoy Nagar Metro",
+          "localName": "ஷெனாய் நகர் மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Green Line",
+          "lat": 13.0789,
+          "lng": 80.2254,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Thiru Vi Ka Park", "localLabel": "திரு.வி.க. பூங்கா", "lat": 13.0791, "lng": 80.2259 }
+          ],
+          "aliases": ["Shenoy Nagar", "Shenoynagar", "Aminjikarai", "ஷெனாய் நகர்"]
+        },
+        {
+          "id": "maa-anna-nagar-east",
+          "name": "Anna Nagar East Metro",
+          "localName": "அண்ணா நகர் கிழக்கு மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Green Line",
+          "lat": 13.085,
+          "lng": 80.2188,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "2nd Avenue / Chintamani", "localLabel": "சிந்தாமணி பக்கம்", "lat": 13.0853, "lng": 80.2191 }
+          ],
+          "aliases": ["Anna Nagar East", "Chintamani", "அண்ணா நகர் கிழக்கு"]
+        },
+        {
+          "id": "maa-anna-nagar-tower",
+          "name": "Anna Nagar Tower Metro",
+          "localName": "அண்ணா நகர் டவர் மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Green Line",
+          "lat": 13.085,
+          "lng": 80.2087,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Visvesvaraya Tower Park", "localLabel": "அண்ணா நகர் டவர் பூங்கா", "lat": 13.0852, "lng": 80.2091 }
+          ],
+          "aliases": ["Anna Nagar", "Anna Nagar Tower", "Tower Park", "அண்ணா நகர்"]
+        },
+        {
+          "id": "maa-thirumangalam",
+          "name": "Thirumangalam Metro",
+          "localName": "திருமங்கலம் மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Green Line",
+          "lat": 13.0852,
+          "lng": 80.2016,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "VR Mall / 100 Feet Road", "localLabel": "விஆர் மால் / 100 அடி சாலை", "lat": 13.0854, "lng": 80.201 }
+          ],
+          "aliases": ["Thirumangalam", "Tirumangalam", "VR Mall", "திருமங்கலம்"]
+        },
+        {
+          "id": "maa-koyambedu",
+          "name": "Koyambedu Metro & CMBT",
+          "localName": "கோயம்பேடு மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Green Line / CMBT",
+          "lat": 13.0734,
+          "lng": 80.1916,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Koyambedu Market Main Gate", "localLabel": "கோயம்பேடு மார்க்கெட்", "lat": 13.0736, "lng": 80.1912 },
+            { "code": "Gate 2", "landmark": "CMBT Bus Terminus", "localLabel": "பேருந்து நிலையம்", "lat": 13.0695, "lng": 80.2036 }
+          ],
+          "aliases": ["Koyambedu", "CMBT", "Koyambedu Market", "கோயம்பேடு"]
+        },
+        {
+          "id": "maa-vadapalani",
+          "name": "Vadapalani Metro",
+          "localName": "வடபழனி மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Green Line",
+          "lat": 13.0501,
+          "lng": 80.2121,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Forum Vijaya Mall / Arcot Road", "localLabel": "ஆற்காடு சாலை", "lat": 13.0505, "lng": 80.2124 }
+          ],
+          "aliases": ["Vadapalani", "Vadapalani Temple", "Forum Mall", "வடபழனி"]
+        },
+        {
+          "id": "maa-ashok-nagar",
+          "name": "Ashok Nagar Metro",
+          "localName": "அசோக் நகர் மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Green Line",
+          "lat": 13.0355,
+          "lng": 80.2113,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Ashok Pillar 100 Feet Road", "localLabel": "அசோக் பில்லர்", "lat": 13.0352, "lng": 80.2117 }
+          ],
+          "aliases": ["Ashok Nagar", "Ashok Pillar", "KK Nagar", "அசோக் நகர்"]
+        },
+        {
+          "id": "maa-ekkattuthangal",
+          "name": "Ekkattuthangal Metro",
+          "localName": "ஈக்காட்டுத்தாங்கல் மெட்ரோ",
+          "modes": ["metro", "bus"],
+          "line": "CMRL Green Line",
+          "lat": 13.0172,
+          "lng": 80.2054,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Olympia Tech Park", "localLabel": "ஒலிம்பியா டெக் பார்க்", "lat": 13.0176, "lng": 80.2059 }
+          ],
+          "aliases": ["Ekkattuthangal", "Ekattuthangal", "Olympia Tech Park", "ஈக்காட்டுத்தாங்கல்"]
+        },
+        {
+          "id": "maa-st-thomas-mount",
+          "name": "St. Thomas Mount Metro",
+          "localName": "பரங்கிமலை மெட்ரோ",
+          "modes": ["metro", "suburban_rail", "bus"],
+          "line": "CMRL Green Line / MRTS",
+          "lat": 12.9951,
+          "lng": 80.1986,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Parangimalai Suburban Station", "localLabel": "பரங்கிமலை ரயில் நிலையம்", "lat": 12.9947, "lng": 80.1981 }
+          ],
+          "aliases": ["St Thomas Mount", "St. Thomas Mount", "Mount Station", "Parangimalai", "பரங்கிமலை"]
+        },
+        {
+          "id": "maa-velachery",
+          "name": "Velachery MRTS & Vijayanagar",
+          "localName": "வேளச்சேரி",
+          "modes": ["suburban_rail", "bus", "auto", "rapido"],
+          "line": "MRTS / MTC Hub",
+          "lat": 12.9759,
+          "lng": 80.2212,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Vijayanagar Bus Terminus", "localLabel": "விஜயநகர் பேருந்து நிலையம்", "lat": 12.9765, "lng": 80.2218 }
+          ],
+          "aliases": ["Velachery", "Vijayanagar", "Phoenix Mall", "வேளச்சேரி"]
+        },
+        {
+          "id": "maa-adyar",
+          "name": "Adyar Depot & LB Road",
+          "localName": "அடையாறு",
+          "modes": ["bus", "suburban_rail", "auto", "rapido"],
+          "line": "MTC / MRTS Indira Nagar",
+          "lat": 13.0012,
+          "lng": 80.2565,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Adyar Signal / LB Road", "localLabel": "அடையாறு சிக்னல்", "lat": 13.0015, "lng": 80.2569 }
+          ],
+          "aliases": ["Adyar", "Adaiyar", "Indira Nagar MRTS", "அடையாறு"]
+        },
+        {
+          "id": "maa-thiruvanmiyur",
+          "name": "Thiruvanmiyur MRTS & Tidel Park",
+          "localName": "திருவான்மியூர்",
+          "modes": ["suburban_rail", "bus", "auto", "rapido"],
+          "line": "MRTS / OMR Gateway",
+          "lat": 12.9896,
+          "lng": 80.2512,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Tidel Park / OMR Junction", "localLabel": "டைடல் பார்க் சந்திப்பு", "lat": 12.9898, "lng": 80.2491 }
+          ],
+          "aliases": ["Thiruvanmiyur", "Tidel Park", "OMR", "திருவான்மியூர்"]
+        },
+        {
+          "id": "maa-tambaram",
+          "name": "Tambaram Junction",
+          "localName": "தாம்பரம்",
+          "modes": ["suburban_rail", "bus", "auto", "rapido"],
+          "line": "Suburban South / MTC",
+          "lat": 12.9259,
+          "lng": 80.1173,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "East Gate", "landmark": "Tambaram East Bus Stand", "localLabel": "தாம்பரம் கிழக்கு", "lat": 12.9255, "lng": 80.1182 }
+          ],
+          "aliases": ["Tambaram", "Thambaram", "Tambaram Sanatorium", "தாம்பரம்"]
+        }
+      ],
+      "corridors": [
+        { "fromHubId": "maa-guindy", "toHubId": "maa-saidapet", "mode": "metro", "minutes": 5, "distanceKm": 1.8, "corridorTag": "cmrl-blue-south" },
+        { "fromHubId": "maa-saidapet", "toHubId": "maa-tnagar", "mode": "rapido", "minutes": 8, "distanceKm": 2.4, "corridorTag": "anna-salai-cit" },
+        { "fromHubId": "maa-saidapet", "toHubId": "maa-tnagar", "mode": "auto", "minutes": 11, "distanceKm": 2.4, "corridorTag": "anna-salai-cit" },
+        { "fromHubId": "maa-guindy", "toHubId": "maa-tnagar", "mode": "bus", "minutes": 34, "distanceKm": 4.6, "corridorTag": "anna-salai-mtc" },
+        { "fromHubId": "maa-guindy", "toHubId": "maa-tnagar", "mode": "rapido", "minutes": 18, "distanceKm": 4.6, "corridorTag": "anna-salai-direct" },
+        { "fromHubId": "maa-guindy", "toHubId": "maa-nandanam", "mode": "metro", "minutes": 8, "distanceKm": 3.9, "corridorTag": "cmrl-blue-south" },
+        { "fromHubId": "maa-nandanam", "toHubId": "maa-tnagar", "mode": "rapido", "minutes": 7, "distanceKm": 1.9, "corridorTag": "chamiers-tnagar" },
+        { "fromHubId": "maa-alandur", "toHubId": "maa-guindy", "mode": "metro", "minutes": 3, "distanceKm": 1.4, "corridorTag": "cmrl-blue-south" },
+        { "fromHubId": "maa-airport", "toHubId": "maa-guindy", "mode": "metro", "minutes": 12, "distanceKm": 6.4, "corridorTag": "cmrl-blue-airport" },
+        { "fromHubId": "maa-central", "toHubId": "maa-saidapet", "mode": "metro", "minutes": 16, "distanceKm": 8.9, "corridorTag": "cmrl-blue-central" },
+        { "fromHubId": "maa-central", "toHubId": "maa-egmore", "mode": "metro", "minutes": 4, "distanceKm": 1.6, "corridorTag": "cmrl-green-east" },
+        { "fromHubId": "maa-koyambedu", "toHubId": "maa-vadapalani", "mode": "metro", "minutes": 6, "distanceKm": 3.4, "corridorTag": "cmrl-green-west" },
+        { "fromHubId": "maa-vadapalani", "toHubId": "maa-tnagar", "mode": "rapido", "minutes": 9, "distanceKm": 3.0, "corridorTag": "kodambakkam-link" },
+        { "fromHubId": "maa-vadapalani", "toHubId": "maa-ashok-nagar", "mode": "metro", "minutes": 4, "distanceKm": 1.8, "corridorTag": "cmrl-green-west" },
+        { "fromHubId": "maa-ashok-nagar", "toHubId": "maa-alandur", "mode": "metro", "minutes": 8, "distanceKm": 3.8, "corridorTag": "cmrl-green-west" },
+        { "fromHubId": "maa-velachery", "toHubId": "maa-guindy", "mode": "rapido", "minutes": 13, "distanceKm": 4.2, "corridorTag": "velachery-guindy" },
+        { "fromHubId": "maa-velachery", "toHubId": "maa-thiruvanmiyur", "mode": "suburban_rail", "minutes": 9, "distanceKm": 4.5, "corridorTag": "mrts-south" },
+        { "fromHubId": "maa-thiruvanmiyur", "toHubId": "maa-adyar", "mode": "rapido", "minutes": 7, "distanceKm": 2.1, "corridorTag": "lb-road-adyar" },
+        { "fromHubId": "maa-tambaram", "toHubId": "maa-guindy", "mode": "suburban_rail", "minutes": 22, "distanceKm": 14.8, "corridorTag": "suburban-gst" }
+      ]
+    },
+    "BLR": {
+      "cityCode": "BLR",
+      "cityName": "Bengaluru",
+      "displayLabel": "Bengaluru - BLR",
+      "primaryLang": "kn",
+      "defaultHubId": "blr-indiranagar",
+      "examplePrompts": [
+        "ಇಂದಿರಾನಗರ ಮೆಟ್ರೋದಿಂದ ಕೋರಮಂಗಲಕ್ಕೆ ಹೋಗಬೇಕು, ₹70 ಬಜೆಟ್",
+        "Silk Board hathra full waterlogging ide, Koramangala poganum max Rs 90"
+      ],
+      "metroSlabs": [
+        { "maxKm": 2, "fareInr": 10 },
+        { "maxKm": 4, "fareInr": 15 },
+        { "maxKm": 6, "fareInr": 20 },
+        { "maxKm": 10, "fareInr": 30 },
+        { "maxKm": 15, "fareInr": 40 },
+        { "maxKm": 25, "fareInr": 50 },
+        { "maxKm": 40, "fareInr": 60 }
+      ],
+      "busSlabs": [
+        { "maxKm": 4, "fareInr": 10 },
+        { "maxKm": 8, "fareInr": 15 },
+        { "maxKm": 14, "fareInr": 22 },
+        { "maxKm": 22, "fareInr": 28 },
+        { "maxKm": 35, "fareInr": 35 }
+      ],
+      "autoCurve": {
+        "baseFareInr": 30,
+        "baseKm": 2.0,
+        "perKmInr": 15,
+        "minFareInr": 30,
+        "nightMultiplier": 1.5,
+        "rainSurgeFactor": 1.3
+      },
+      "rapidoCurve": {
+        "baseFareInr": 25,
+        "baseKm": 1.5,
+        "perKmInr": 11,
+        "minFareInr": 29,
+        "nightMultiplier": 1.25,
+        "rainSurgeFactor": 1.2
+      },
+      "hubs": [
+        {
+          "id": "blr-majestic",
+          "name": "Nadaprabhu Kempegowda Majestic",
+          "localName": "ಮೆಜೆಸ್ಟಿಕ್",
+          "modes": ["metro", "bus", "suburban_rail"],
+          "line": "Purple / Green Interchange",
+          "lat": 12.9756,
+          "lng": 77.5728,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate A", "landmark": "KSR Bengaluru Railway Station", "localLabel": "ರೈಲ್ವೆ ನಿಲ್ದಾಣ", "lat": 12.9767, "lng": 77.5712 },
+            { "code": "Gate B", "landmark": "Kempegowda Bus Station (BMTC)", "localLabel": "ಬಸ್ ನಿಲ್ದಾಣ", "lat": 12.9776, "lng": 77.5734 }
+          ],
+          "aliases": ["Majestic", "Kempegowda", "KBS", "Majestic Metro", "ಮೆಜೆಸ್ಟಿಕ್"]
+        },
+        {
+          "id": "blr-mg-road",
+          "name": "MG Road Metro",
+          "localName": "ಎಂ.ಜಿ. ರೋಡ್ ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.9756,
+          "lng": 77.6066,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Church Street & Anil Kumble Circle", "localLabel": "ಚರ್ಚ್ ಸ್ಟ್ರೀಟ್", "lat": 12.9759, "lng": 77.6062 }
+          ],
+          "aliases": ["MG Road", "M.G. Road", "Church Street", "Brigade Road", "ಎಂಜಿ ರೋಡ್"]
+        },
+        {
+          "id": "blr-trinity",
+          "name": "Trinity Metro",
+          "localName": "ಟ್ರಿನಿಟಿ ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.973,
+          "lng": 77.617,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Trinity Circle & Ulsoor Link", "localLabel": "ಟ್ರಿನಿಟಿ ವೃತ್ತ", "lat": 12.9733, "lng": 77.6174 }
+          ],
+          "aliases": ["Trinity", "Trinity Circle", "ಟ್ರಿನಿಟಿ"]
+        },
+        {
+          "id": "blr-halasuru",
+          "name": "Halasuru Metro",
+          "localName": "ಹಲಸೂರು ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.9765,
+          "lng": 77.6266,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "CMH Road / Domlur Flyover Link", "localLabel": "ಸಿಎಂಎಚ್ ರೋಡ್", "lat": 12.9769, "lng": 77.627 }
+          ],
+          "aliases": ["Halasuru", "Ulsoor", "Ulsoor Lake", "ಹಲಸೂರು"]
+        },
+        {
+          "id": "blr-indiranagar",
+          "name": "Indiranagar Metro",
+          "localName": "ಇಂದಿರಾನಗರ ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.9784,
+          "lng": 77.6386,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "100 Feet Road South / Koramangala Link", "localLabel": "100 ಅಡಿ ರಸ್ತೆ", "lat": 12.978, "lng": 77.639 },
+            { "code": "Gate 2", "landmark": "CMH Road / Chinmaya Mission", "localLabel": "ಸಿಎಂಎಚ್ ರಸ್ತೆ", "lat": 12.9788, "lng": 77.6383 }
+          ],
+          "aliases": ["Indiranagar", "Indira Nagar", "100 Feet Road", "CMH Road", "ಇಂದಿರಾನಗರ"]
+        },
+        {
+          "id": "blr-sv-road",
+          "name": "Swami Vivekananda Road Metro",
+          "localName": "ಎಸ್.ವಿ. ರೋಡ್ ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.9859,
+          "lng": 77.6448,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Old Madras Road / Old Airport Link", "localLabel": "ಹಳೆ ಮದ್ರಾಸ್ ರಸ್ತೆ", "lat": 12.9862, "lng": 77.6451 }
+          ],
+          "aliases": ["SV Road", "Swami Vivekananda Road", "Old Madras Road", "ಎಸ್.ವಿ. ರೋಡ್"]
+        },
+        {
+          "id": "blr-baiyappanahalli",
+          "name": "Baiyappanahalli Metro",
+          "localName": "ಬೈಯಪ್ಪನಹಳ್ಳಿ ಮೆಟ್ರೋ",
+          "modes": ["metro", "suburban_rail", "bus"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.9907,
+          "lng": 77.6524,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "SMVT Bengaluru Railway Link", "localLabel": "ರೈಲ್ವೆ ನಿಲ್ದಾಣ ಸಂಪರ್ಕ", "lat": 12.9912, "lng": 77.6528 }
+          ],
+          "aliases": ["Baiyappanahalli", "Byappanahalli", "SMVT", "ಬೈಯಪ್ಪನಹಳ್ಳಿ"]
+        },
+        {
+          "id": "blr-kr-puram",
+          "name": "KR Pura Metro & Tin Factory",
+          "localName": "ಕೆ.ಆರ್. ಪುರಂ",
+          "modes": ["metro", "suburban_rail", "bus"],
+          "line": "Purple Line / Outer Ring Road",
+          "lat": 12.9999,
+          "lng": 77.6776,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Tin Factory / ORR Bus Stop", "localLabel": "ಟಿನ್ ಫ್ಯಾಕ್ಟರಿ", "lat": 12.9972, "lng": 77.6695 }
+          ],
+          "aliases": ["KR Puram", "KR Pura", "Tin Factory", "K R Puram", "ಕೆಆರ್ ಪುರಂ"]
+        },
+        {
+          "id": "blr-hoodi",
+          "name": "Hoodi Metro",
+          "localName": "ಹೂಡಿ ಮೆಟ್ರೋ",
+          "modes": ["metro", "suburban_rail"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.989,
+          "lng": 77.7114,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "ITPL Main Road / Graphite", "localLabel": "ಐಟಿಪಿಎಲ್ ರಸ್ತೆ", "lat": 12.9888, "lng": 77.7119 }
+          ],
+          "aliases": ["Hoodi", "Hoodi Circle", "Graphite India", "ಹೂಡಿ"]
+        },
+        {
+          "id": "blr-pattandur-agrahara",
+          "name": "Pattandur Agrahara (ITPL)",
+          "localName": "ಪಟ್ಟಂದೂರು ಅಗ್ರಹಾರ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.9876,
+          "lng": 77.7376,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "ITPL Gate / ITPB", "localLabel": "ಐಟಿಪಿಎಲ್ ಗೇಟ್", "lat": 12.9873, "lng": 77.7379 }
+          ],
+          "aliases": ["ITPL", "ITPB", "Pattandur Agrahara", "Whitefield ITPL", "ಐಟಿಪಿಎಲ್"]
+        },
+        {
+          "id": "blr-whitefield",
+          "name": "Whitefield (Kadugodi) Metro",
+          "localName": "ವೈಟ್‌ಫೀಲ್ಡ್ ಮೆಟ್ರೋ",
+          "modes": ["metro", "suburban_rail", "bus"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.9956,
+          "lng": 77.7579,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Kadugodi Bus Stand", "localLabel": "ಕಾಡುಗೋಡಿ ಬಸ್ ನಿಲ್ದಾಣ", "lat": 12.9953, "lng": 77.7582 }
+          ],
+          "aliases": ["Whitefield", "Kadugodi", "White Field", "ವೈಟ್‌ಫೀಲ್ಡ್"]
+        },
+        {
+          "id": "blr-cubbon-park",
+          "name": "Cubbon Park Metro",
+          "localName": "ಕಬ್ಬನ್ ಪಾರ್ಕ್ ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.9809,
+          "lng": 77.5975,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Chinnaswamy Stadium / Minsk Square", "localLabel": "ಚಿನ್ನಸ್ವಾಮಿ ಸ್ಟೇಡಿಯಂ", "lat": 12.9804, "lng": 77.5979 }
+          ],
+          "aliases": ["Cubbon Park", "Minsk Square", "Chinnaswamy", "ಕಬ್ಬನ್ ಪಾರ್ಕ್"]
+        },
+        {
+          "id": "blr-vidhana-soudha",
+          "name": "Dr. B.R. Ambedkar Vidhana Soudha",
+          "localName": "ವಿಧಾನಸೌಧ ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.9794,
+          "lng": 77.5912,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "High Court & Vidhana Soudha", "localLabel": "ವಿಧಾನಸೌಧ", "lat": 12.9796, "lng": 77.5908 }
+          ],
+          "aliases": ["Vidhana Soudha", "High Court Bengaluru", "ವಿಧಾನಸೌಧ"]
+        },
+        {
+          "id": "blr-vijayanagar",
+          "name": "Vijayanagar Metro",
+          "localName": "ವಿಜಯನಗರ ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.9709,
+          "lng": 77.5374,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Vijayanagar TTMC Bus Stand", "localLabel": "ವಿಜಯನಗರ ಟಿಟಿಎಂಸಿ", "lat": 12.9712, "lng": 77.5378 }
+          ],
+          "aliases": ["Vijayanagar", "Vijaya Nagar", "Vijayanagara", "ವಿಜಯನಗರ"]
+        },
+        {
+          "id": "blr-mysuru-road",
+          "name": "Mysuru Road Metro",
+          "localName": "ಮೈಸೂರು ರೋಡ್ ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.9467,
+          "lng": 77.5301,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Satellite Bus Terminus", "localLabel": "ಸ್ಯಾಟಲೈಟ್ ಬಸ್ ನಿಲ್ದಾಣ", "lat": 12.9472, "lng": 77.5306 }
+          ],
+          "aliases": ["Mysore Road", "Mysuru Road", "Satellite Bus Stand", "ಮೈಸೂರು ರೋಡ್"]
+        },
+        {
+          "id": "blr-kengeri",
+          "name": "Kengeri Metro",
+          "localName": "ಕೆಂಗೇರಿ ಮೆಟ್ರೋ",
+          "modes": ["metro", "suburban_rail", "bus"],
+          "line": "Namma Metro Purple Line",
+          "lat": 12.9078,
+          "lng": 77.4766,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Kengeri TTMC & Railway Link", "localLabel": "ಕೆಂಗೇರಿ ಟಿಟಿಎಂಸಿ", "lat": 12.9081, "lng": 77.477 }
+          ],
+          "aliases": ["Kengeri", "Kengeri TTMC", "ಕೆಂಗೇರಿ"]
+        },
+        {
+          "id": "blr-yeshwanthpur",
+          "name": "Yeshwanthpur Metro",
+          "localName": "ಯಶವಂತಪುರ ಮೆಟ್ರೋ",
+          "modes": ["metro", "suburban_rail", "bus"],
+          "line": "Namma Metro Green Line",
+          "lat": 13.0233,
+          "lng": 77.5499,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Yeshwanthpur Railway Station", "localLabel": "ಯಶವಂತಪುರ ರೈಲ್ವೆ", "lat": 13.0238, "lng": 77.5504 }
+          ],
+          "aliases": ["Yeshwanthpur", "Yeshwantpur", "Yeswanthpur", "ಯಶವಂತಪುರ"]
+        },
+        {
+          "id": "blr-malleshwaram",
+          "name": "Mantri Square Sampige Road",
+          "localName": "ಮಲ್ಲೇಶ್ವರಂ / ಸಂಪಿಗೆ ರೋಡ್",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Green Line",
+          "lat": 12.9906,
+          "lng": 77.5706,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Mantri Square Mall / Sampige Road", "localLabel": "ಮಂತ್ರಿ ಸ್ಕ್ವೇರ್", "lat": 12.991, "lng": 77.5709 }
+          ],
+          "aliases": ["Malleshwaram", "Sampige Road", "Mantri Square", "ಮಲ್ಲೇಶ್ವರಂ"]
+        },
+        {
+          "id": "blr-lalbagh",
+          "name": "Lalbagh Metro",
+          "localName": "ಲಾಲ್‌ಬಾಗ್ ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Green Line",
+          "lat": 12.9463,
+          "lng": 77.5801,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Lalbagh West Gate", "localLabel": "ಲಾಲ್‌ಬಾಗ್ ಪಶ್ಚಿಮ ದ್ವಾರ", "lat": 12.9467, "lng": 77.5805 }
+          ],
+          "aliases": ["Lalbagh", "Lal Bagh", "Minerva Circle", "ಲಾಲ್‌ಬಾಗ್"]
+        },
+        {
+          "id": "blr-jayanagar",
+          "name": "Jayanagar Metro",
+          "localName": "ಜಯನಗರ ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Green Line",
+          "lat": 12.9296,
+          "lng": 77.5801,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Jayanagar 4th Block Shopping Complex", "localLabel": "ಜಯನಗರ 4ನೇ ಬ್ಲಾಕ್", "lat": 12.9292, "lng": 77.5812 }
+          ],
+          "aliases": ["Jayanagar", "Jaya Nagar", "Jayanagar 4th Block", "ಜಯನಗರ"]
+        },
+        {
+          "id": "blr-rv-road",
+          "name": "Rashtreeya Vidyalaya Road Metro",
+          "localName": "ಆರ್.ವಿ. ರೋಡ್ ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Green / Yellow Interchange",
+          "lat": 12.9214,
+          "lng": 77.5803,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Jayanagar 5th Block / Silk Board Link", "localLabel": "ಆರ್.ವಿ. ರೋಡ್", "lat": 12.9218, "lng": 77.5806 }
+          ],
+          "aliases": ["RV Road", "R.V. Road", "Rashtreeya Vidyalaya", "ಆರ್‌ವಿ ರೋಡ್"]
+        },
+        {
+          "id": "blr-banashankari",
+          "name": "Banashankari Metro",
+          "localName": "ಬನಶಂಕರಿ ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Green Line",
+          "lat": 12.9154,
+          "lng": 77.5736,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Banashankari TTMC Bus Hub", "localLabel": "ಬನಶಂಕರಿ ಟಿಟಿಎಂಸಿ", "lat": 12.9158, "lng": 77.5739 }
+          ],
+          "aliases": ["Banashankari", "BSK", "Banashankari TTMC", "ಬನಶಂಕರಿ"]
+        },
+        {
+          "id": "blr-jp-nagar",
+          "name": "JP Nagar Metro",
+          "localName": "ಜೆ.ಪಿ. ನಗರ ಮೆಟ್ರೋ",
+          "modes": ["metro", "bus"],
+          "line": "Namma Metro Green Line",
+          "lat": 12.9073,
+          "lng": 77.5732,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Outer Ring Road / Sarakki Gate", "localLabel": "ಸಾರಕ್ಕಿ ಗೇಟ್", "lat": 12.9076, "lng": 77.5736 }
+          ],
+          "aliases": ["JP Nagar", "J.P. Nagar", "Sarakki", "ಜೆಪಿ ನಗರ"]
+        },
+        {
+          "id": "blr-silk-board",
+          "name": "Silk Board Junction",
+          "localName": "ಸಿಲ್ಕ್ ಬೋರ್ಡ್",
+          "modes": ["metro", "bus", "auto", "rapido"],
+          "line": "Yellow Line / ORR / Hosur Rd",
+          "lat": 12.9177,
+          "lng": 77.6238,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "BTM Layout / Hosur Road Side", "localLabel": "ಬಿಟಿಎಂ ಲೇಔಟ್ ಪக்கம்", "lat": 12.9173, "lng": 77.6228 },
+            { "code": "Gate 2", "landmark": "HSR Layout / ORR Eastbound", "localLabel": "ಎಚ್‌ಎಸ್‌ಆರ್ ಪக்கம்", "lat": 12.9179, "lng": 77.6249 }
+          ],
+          "aliases": ["Silk Board", "Silkboard", "Central Silk Board", "ಸಿಲ್ಕ್ ಬೋರ್ಡ್"]
+        },
+        {
+          "id": "blr-koramangala",
+          "name": "Koramangala Sony World / 4th Block",
+          "localName": "ಕೋರಮಂಗಲ",
+          "modes": ["bus", "auto", "rapido"],
+          "line": "BMTC Inner Ring Road",
+          "lat": 12.9352,
+          "lng": 77.6245,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate A", "landmark": "Sony World Junction / 80 Feet Rd", "localLabel": "ಸೋನಿ ವರ್ಲ್ಡ್ ಜಂಕ್ಷನ್", "lat": 12.9357, "lng": 77.6254 }
+          ],
+          "aliases": ["Koramangala", "Kormangala", "Koramangala 4th Block", "Sony World", "ಕೋರಮಂಗಲ"]
+        },
+        {
+          "id": "blr-hsr-layout",
+          "name": "HSR Layout 27th Main",
+          "localName": "ಎಚ್.ಎಸ್.ಆರ್. ಲೇಔಟ್",
+          "modes": ["bus", "auto", "rapido"],
+          "line": "ORR / Agara Link",
+          "lat": 12.9121,
+          "lng": 77.6446,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "BDA Complex / 27th Main", "localLabel": "ಬಿಡಿಎ ಕಾಂಪ್ಲೆಕ್ಸ್", "lat": 12.9125, "lng": 77.6442 }
+          ],
+          "aliases": ["HSR", "HSR Layout", "Agara", "ಎಚ್‌ಎಸ್‌ಆರ್"]
+        },
+        {
+          "id": "blr-btm-layout",
+          "name": "BTM Layout Water Tank",
+          "localName": "ಬಿ.ಟಿ.ಎಂ. ಲೇಔಟ್",
+          "modes": ["metro", "bus", "auto", "rapido"],
+          "line": "Yellow Line / ORR",
+          "lat": 12.9166,
+          "lng": 77.6101,
+          "isInterchange": false,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Udupi Garden / 100ft Ring Rd", "localLabel": "ಉಡುಪಿ ಗಾರ್ಡನ್", "lat": 12.9169, "lng": 77.6106 }
+          ],
+          "aliases": ["BTM", "BTM Layout", "Udupi Garden", "ಬಿಟಿಎಂ"]
+        },
+        {
+          "id": "blr-domlur",
+          "name": "Domlur Flyover & TTMC",
+          "localName": "ದೊಮ್ಮಲೂರು",
+          "modes": ["bus", "auto", "rapido"],
+          "line": "BMTC Old Airport Rd",
+          "lat": 12.9609,
+          "lng": 77.6387,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "EGL / Inner Ring Road", "localLabel": "ದೊಮ್ಮಲೂರು ಫ್ಲೈಓವರ್", "lat": 12.9612, "lng": 77.6391 }
+          ],
+          "aliases": ["Domlur", "Dommaluru", "EGL", "ದೊಮ್ಮಲೂರು"]
+        },
+        {
+          "id": "blr-bellandur",
+          "name": "Bellandur Gate (Ecospace)",
+          "localName": "ಬೆಳ್ಳಂದೂರು",
+          "modes": ["bus", "suburban_rail", "auto", "rapido"],
+          "line": "ORR IT Corridor",
+          "lat": 12.9279,
+          "lng": 77.6762,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Ecospace / ORR Bus Bay", "localLabel": "ಇಕೋಸ್ಪೇಸ್", "lat": 12.9272, "lng": 77.6789 }
+          ],
+          "aliases": ["Bellandur", "Ecospace", "Bellanduru", "ಬೆಳ್ಳಂದೂರು"]
+        },
+        {
+          "id": "blr-marathahalli",
+          "name": "Marathahalli Bridge",
+          "localName": "ಮಾರತ್ತಹಳ್ಳಿ",
+          "modes": ["bus", "auto", "rapido"],
+          "line": "ORR / Old Airport Rd",
+          "lat": 12.9592,
+          "lng": 77.6974,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Marathahalli Kalamandir Junction", "localLabel": "ಮಾರತ್ತಹಳ್ಳಿ ಸೇತುವೆ", "lat": 12.9595, "lng": 77.6979 }
+          ],
+          "aliases": ["Marathahalli", "Marthahalli", "Marathalli", "ಮಾರತ್ತಹಳ್ಳಿ"]
+        },
+        {
+          "id": "blr-electronic-city",
+          "name": "Electronic City Phase 1",
+          "localName": "ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಿಟಿ",
+          "modes": ["metro", "bus", "auto", "rapido"],
+          "line": "Yellow Line / Hosur Elevated",
+          "lat": 12.8452,
+          "lng": 77.6602,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Infosys / Wipro Avenue", "localLabel": "ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಿಟಿ ಫೇಸ್ 1", "lat": 12.8456, "lng": 77.6609 }
+          ],
+          "aliases": ["Electronic City", "E City", "E-City", "ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಿಟಿ"]
+        },
+        {
+          "id": "blr-hebbal",
+          "name": "Hebbal Flyover & Kempapura",
+          "localName": "ಹೆಬ್ಬಾಳ",
+          "modes": ["suburban_rail", "bus", "auto", "rapido"],
+          "line": "ORR North / Airport Vayu Vajra",
+          "lat": 13.0358,
+          "lng": 77.597,
+          "isInterchange": true,
+          "exitGates": [
+            { "code": "Gate 1", "landmark": "Hebbal KIA Bus Bay", "localLabel": "ಹೆಬ್ಬಾಳ ಬಸ್ ನಿಲ್ದಾಣ", "lat": 13.0362, "lng": 77.5975 }
+          ],
+          "aliases": ["Hebbal", "Hebbal Flyover", "Manyata Link", "ಹೆಬ್ಬಾಳ"]
+        }
+      ],
+      "corridors": [
+        { "fromHubId": "blr-indiranagar", "toHubId": "blr-halasuru", "mode": "metro", "minutes": 3, "distanceKm": 1.4, "corridorTag": "namma-purple-east" },
+        { "fromHubId": "blr-halasuru", "toHubId": "blr-domlur", "mode": "rapido", "minutes": 6, "distanceKm": 2.2, "corridorTag": "indiranagar-domlur" },
+        { "fromHubId": "blr-indiranagar", "toHubId": "blr-koramangala", "mode": "rapido", "minutes": 15, "distanceKm": 5.3, "corridorTag": "100ft-irr-corridor" },
+        { "fromHubId": "blr-domlur", "toHubId": "blr-koramangala", "mode": "rapido", "minutes": 9, "distanceKm": 3.4, "corridorTag": "irr-koramangala" },
+        { "fromHubId": "blr-majestic", "toHubId": "blr-indiranagar", "mode": "metro", "minutes": 17, "distanceKm": 7.6, "corridorTag": "namma-purple-core" },
+        { "fromHubId": "blr-majestic", "toHubId": "blr-mg-road", "mode": "metro", "minutes": 9, "distanceKm": 4.0, "corridorTag": "namma-purple-core" },
+        { "fromHubId": "blr-mg-road", "toHubId": "blr-koramangala", "mode": "auto", "minutes": 18, "distanceKm": 5.4, "corridorTag": "hosur-richmond-link" },
+        { "fromHubId": "blr-indiranagar", "toHubId": "blr-kr-puram", "mode": "metro", "minutes": 11, "distanceKm": 5.1, "corridorTag": "namma-purple-east" },
+        { "fromHubId": "blr-kr-puram", "toHubId": "blr-whitefield", "mode": "metro", "minutes": 18, "distanceKm": 9.5, "corridorTag": "namma-purple-whitefield" },
+        { "fromHubId": "blr-majestic", "toHubId": "blr-jayanagar", "mode": "metro", "minutes": 14, "distanceKm": 5.9, "corridorTag": "namma-green-south" },
+        { "fromHubId": "blr-jayanagar", "toHubId": "blr-silk-board", "mode": "rapido", "minutes": 14, "distanceKm": 5.2, "corridorTag": "btm-silk-board" },
+        { "fromHubId": "blr-silk-board", "toHubId": "blr-koramangala", "mode": "rapido", "minutes": 8, "distanceKm": 2.3, "corridorTag": "hosur-silkboard" },
+        { "fromHubId": "blr-silk-board", "toHubId": "blr-hsr-layout", "mode": "rapido", "minutes": 8, "distanceKm": 2.5, "corridorTag": "orr-hsr" },
+        { "fromHubId": "blr-silk-board", "toHubId": "blr-bellandur", "mode": "bus", "minutes": 26, "distanceKm": 6.4, "corridorTag": "orr-silkboard-bellandur" },
+        { "fromHubId": "blr-hsr-layout", "toHubId": "blr-bellandur", "mode": "rapido", "minutes": 11, "distanceKm": 4.0, "corridorTag": "orr-agara-bellandur" },
+        { "fromHubId": "blr-bellandur", "toHubId": "blr-marathahalli", "mode": "bus", "minutes": 18, "distanceKm": 4.4, "corridorTag": "orr-bellandur-marathahalli" },
+        { "fromHubId": "blr-silk-board", "toHubId": "blr-electronic-city", "mode": "bus", "minutes": 24, "distanceKm": 9.8, "corridorTag": "hosur-elevated" },
+        { "fromHubId": "blr-majestic", "toHubId": "blr-yeshwanthpur", "mode": "metro", "minutes": 14, "distanceKm": 6.4, "corridorTag": "namma-green-north" }
+      ]
+    }
+  }
+}

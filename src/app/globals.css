@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --bg-ground: #f4fbf6;
+  --bg-surface: #eaf7ee;
+  --bg-card: #ffffff;
+  --ink-primary: #0f2417;
+  --ink-secondary: #324f3c;
+  --ink-muted: #4b6755;
+  --ink-on-dark: #ffffff;
+  --accent-signal: #07b53b;
+  --accent-accessible: #047826;
+  --accent-depth: #03541b;
+  --accent-mint-soft: #e2f6e9;
+  --accent-amber: #f59e0b;
+  --border-hairline: #d4ebdc;
+  --border-emerald: #6fd390;
+  --alert-bg: #fef3c7;
+  --alert-ink: #92400e;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-ground);
+    color: var(--ink-primary);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.5;
+    caret-color: var(--accent-accessible);
+  }
+
+  * {
+    border-color: var(--border-hairline);
+  }
+
+  ::selection {
+    background-color: var(--accent-accessible);
+    color: var(--ink-on-dark);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.font-utility-sans {
+  font-family:
+    var(--font-body),
+    var(--font-tamil),
+    var(--font-kannada),
+    var(--font-devanagari),
+    "Nirmala UI",
+    "Segoe UI",
+    system-ui,
+    sans-serif;
+}
+
+.font-display {
+  font-family:
+    var(--font-display),
+    var(--font-tamil),
+    var(--font-kannada),
+    var(--font-devanagari),
+    var(--font-body),
+    system-ui,
+    sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.tabular-metrics {
+  font-variant-numeric: tabular-nums;
+}
+
+.picko-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.picko-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.picko-scroll::-webkit-scrollbar-thumb {
+  background: #bfe6cb;
+  border-radius: 9999px;
+}
+
+/* Accessible #047826 background guarantees >= 5.3:1 white text contrast outdoors */
+.btn-tactile-green {
+  background-color: var(--accent-accessible);
+  color: var(--ink-on-dark);
+  border-bottom: 4px solid var(--accent-depth);
+  box-shadow: 0 8px 18px -6px rgba(4, 120, 38, 0.36);
+}
+.btn-tactile-green:hover:not(:disabled) {
+  background-color: #036921;
+}
+.btn-tactile-green:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.btn-tactile-white {
+  background-color: var(--bg-card);
+  color: var(--ink-primary);
+  border: 2px solid var(--border-hairline);
+  border-bottom-width: 4px;
+}
+.btn-tactile-white:hover:not(:disabled) {
+  background-color: var(--bg-surface);
+  border-color: var(--border-emerald);
+}
+.btn-tactile-white:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+@keyframes eq-bar {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.voice-eq-bar {
+  transform-origin: bottom;
+  animation: eq-bar 0.8s ease-in-out infinite;
+}
+
+@keyframes kolam-pulse {
+  0%,
+  100% {
+    transform: scale(0.97);
+    opacity: 0.78;
+  }
+  50% {
+    transform: scale(1.04);
+    opacity: 1;
+  }
+}
+
+.kolam-orb-pulse {
+  animation: kolam-pulse 2.2s ease-in-out infinite;
+}
